@@ -1,0 +1,1 @@
+{"id": "hind", "family": "Hind", "subsets": ["devanagari", "extra", "latin", "latin-ext"], "weights": [300, 400, 500, 600, 700], "styles": ["normal"], "defSubset": "latin", "variable": false, "lastModified": "2026-04-24", "category": "sans-serif", "license": "OFL-1.1", "type": "google", "url": "https://registry.npmjs.org/@fontsource/hind/-/hind-6.0.0.tgz"}

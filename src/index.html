@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self' blob: data:; worker-src blob:; script-src 'self' blob: 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self' blob: data:; base-uri 'none'; object-src 'none'">
+<title>Smit PDF</title>
+<link rel="icon" href="data:image/svg+xml;base64,@FAVICON@">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<input type="file" id="pick" accept="application/pdf,.pdf" hidden>
+<input type="file" id="photos" accept="image/jpeg,image/webp,image/png" multiple hidden>
+<input type="file" id="insert" accept="image/jpeg,image/webp,image/png" hidden>
+<header>
+  <button id="back-upload" class="doc bare" title="Back to uploads">{{arrow-left}} Back</button>
+  <button id="home" title="Home" aria-label="Smit PDF home">@LOGO@<b>Smit PDF</b></button>
+  <div class="head-doc doc"><b id="file-title"></b><small id="summary"></small></div>
+  <div class="flex"></div>
+  <span class="private start">{{shield-check}} On this device</span>
+  <button id="help" title="Help" class="bare">{{circle-question-mark}}<span class="start">Help</span></button>
+  <button id="undo" class="doc bare" title="Undo (Ctrl+Z)">{{undo-2}}</button>
+  <button id="redo" class="doc bare" title="Redo (Ctrl+Y)">{{redo-2}}</button>
+  <button id="export" class="doc primary">{{download}}<span>Export<span class="big"> PDF</span></span></button>
+</header>
+<main class="start" id="landing">
+<section>
+  <h1>Get every page upright<span>.</span></h1>
+  <p>Edit PDFs and photos, or choose to fix rotated pages automatically.</p>
+  <div id="drop">
+    <svg class="diagram" viewBox="0 0 344 149" aria-hidden="true">
+      <defs>
+        <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r="1.05" fill="#dedad4"/></pattern>
+        <g id="sheet"><path d="M-32-52H17L40-30V44Q40 52 32 52H-32Q-40 52-40 44V-44Q-40-52-32-52Z" fill="#fff" stroke="#242b35" stroke-width="2.2"/><path d="M17-52V-36Q17-30 23-30H40" stroke="#242b35" stroke-width="2.2" fill="#ffded1"/><path d="M-26-31h21M-26-24h14" stroke="#e84a2e" stroke-width="4.2" stroke-linecap="round"/><path d="M-26-8h51M-26 1h51M-26 10h34M-26 25h50M-26 34h24" fill="none" stroke="#59606c" stroke-width="3" stroke-linecap="round"/></g>
+      </defs>
+      <rect x="7" y="9" width="330" height="135" rx="45" fill="url(#dots)"/>
+      <g transform="translate(79 77) rotate(-102)"><rect x="-46" y="-46" width="78" height="104" rx="8" fill="#dcd8d3"/><use href="#sheet"/></g>
+      <path d="M147 84Q165 48 201 69M193 54l10 16-18 6" fill="none" stroke="#e84a2e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="translate(267 71)"><rect x="-35" y="-46" width="81" height="104" rx="8" fill="#ffc9b5"/><use href="#sheet"/></g>
+      <circle cx="303" cy="112" r="18.5" fill="#237e60" stroke="white" stroke-width="3"/>
+      <path d="m295 112 5 5 10-11" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div class="actions"><button class="primary" id="open">{{file-up}} Open PDF</button><button class="outline" id="import">{{images}} Import photos</button></div>
+    <p class="drag-copy">or drop a PDF or images here</p>
+    <label class="language">{{scan-text}}<span>Photo text</span><select aria-label="Photo text language" id="lang"><option value="eng">English</option><option value="hin+eng">Hindi + English</option><option value="mar+eng">Marathi + English</option></select></label>
+  </div>
+  <button id="sample" class="link">{{file-scan}} Try a sample PDF {{arrow-right}}</button>
+</section>
+<footer>{{lock-keyhole}} Your files stay on this device. No uploads.</footer>
+</main>
+<main class="doc" id="desk">
+<nav id="tools">
+  <button id="list" title="Pages">{{panel-left}} <span>Pages</span></button><i></i>
+  <button class="active" data-tool="select" title="Select or edit">{{mouse-pointer-2}}<span>Edit</span></button>
+  <button id="read" title="Recognize text in a scan">{{scan-text}}<span>Read text</span></button>
+  <button data-tool="text" title="Add text">{{type}}<span>Text</span></button>
+  <button id="add-image" title="Add image">{{image-plus}}<span>Image</span></button>
+  <button data-tool="lift" title="Move or replace a region">{{square-dashed-mouse-pointer}}<span>Region</span></button>
+  <button data-tool="cover" title="Cover an area">{{eraser}}<span>Cover</span></button>
+  <button data-tool="highlight" title="Highlight">{{highlighter}}<span>Highlight</span></button>
+  <button data-tool="draw" title="Draw or sign">{{pen-line}}<span>Draw</span></button>
+  <i></i>
+  <button id="ccw" title="Rotate left">{{rotate-ccw}}</button><button id="cw" title="Rotate right">{{rotate-cw}}</button>
+  <button class="phone" id="options" title="Page details">{{settings-2}}</button>
+</nav>
+<div id="workspace">
+  <aside id="rail">
+    <div class="bar"><b>Pages</b><span id="count" class="num"></span><button class="bare" id="close-rail" title="Close pages">{{x}}</button></div>
+    <select id="filter" aria-label="Filter pages"><option>All pages</option></select>
+    <div id="thumbs"></div>
+  </aside>
+  <div class="veil" id="veil"></div>
+  <div id="center">
+    <div id="notice" hidden><span></span><button id="dismiss" class="link">Looks right</button></div>
+    <div id="scroll"><div id="bounds"><div id="paper"><canvas id="base"></canvas><canvas id="paint"></canvas><div id="targets"></div></div></div></div>
+    <div id="pager">
+      <button class="bare" id="prev" title="Previous page">{{chevron-left}}</button>
+      <input id="number" type="number" min="1" aria-label="Go to page"><span id="total"></span>
+      <button class="bare" id="next" title="Next page">{{chevron-right}}</button>
+      <i></i>
+      <button id="out" class="bare" title="Zoom out">{{minus}}</button>
+      <button id="zoom" class="bare" title="Fit to page"></button>
+      <button id="in" class="bare" title="Zoom in">{{plus}}</button>
+      <button id="fit" class="bare" title="Fit to width">{{expand}}</button>
+    </div>
+  </div>
+  <aside id="side"><div class="bar"><b id="side-title">Page details</b><button class="bare" id="close-side" title="Close">{{x}}</button></div>
+    <div id="inspector"></div>
+  </aside>
+</div>
+</main>
+<dialog id="dialog"><div class="bar"><b id="modal-title"></b><button id="modal-x" class="bare" title="Close">{{x}}</button></div><div id="content"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<div id="busy" hidden><div id="loading"><div class="brand">@LOGO@</div><h2 id="operation"></h2><p id="sub"></p><progress max="100"></progress><div id="stop-wrap"><button class="link" id="stop">Stop</button></div></div></div>
+<!--PACKS-->
+<script>/*SCRIPT*/</script>
+</body>
+</html>

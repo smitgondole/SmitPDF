@@ -1,0 +1,1 @@
+{"id": "mukta", "family": "Mukta", "subsets": ["devanagari", "extra", "latin", "latin-ext"], "weights": [200, 300, 400, 500, 600, 700, 800], "styles": ["normal"], "defSubset": "latin", "variable": false, "lastModified": "2026-03-26", "category": "sans-serif", "license": "OFL-1.1", "type": "google", "url": "https://registry.npmjs.org/@fontsource/mukta/-/mukta-6.0.0.tgz"}

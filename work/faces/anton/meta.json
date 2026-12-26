@@ -1,0 +1,1 @@
+{"id": "anton", "family": "Anton", "subsets": ["extra", "latin", "latin-ext", "vietnamese"], "weights": [400], "styles": ["normal"], "defSubset": "latin", "variable": false, "lastModified": "2026-04-27", "category": "display", "license": "OFL-1.1", "type": "google", "url": "https://registry.npmjs.org/@fontsource/anton/-/anton-6.0.0.tgz"}

@@ -1,0 +1,1 @@
+{"id": "orbitron", "family": "Orbitron", "subsets": ["extra", "latin"], "weights": [400, 500, 600, 700, 800, 900], "styles": ["normal"], "defSubset": "latin", "variable": true, "lastModified": "2026-03-12", "category": "display", "license": "OFL-1.1", "type": "google", "url": "https://registry.npmjs.org/@fontsource-variable/orbitron/-/orbitron-6.0.0.tgz"}

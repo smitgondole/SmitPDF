@@ -1,0 +1,1 @@
+{"id": "amarna", "family": "Amarna", "subsets": ["extra", "latin", "latin-ext"], "weights": [100, 200, 300, 400, 500, 600, 700], "styles": ["italic", "normal"], "defSubset": "latin", "variable": true, "lastModified": "2026-12-02", "category": "sans-serif", "license": "OFL-1.1", "type": "google", "url": "https://registry.npmjs.org/@fontsource-variable/amarna/-/amarna-6.0.0.tgz"}

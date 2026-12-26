@@ -1,0 +1,1 @@
+{"id": "pt-serif", "family": "PT Serif", "subsets": ["cyrillic", "cyrillic-ext", "extra", "latin", "latin-ext"], "weights": [400, 700], "styles": ["italic", "normal"], "defSubset": "latin", "variable": false, "lastModified": "2026-11-18", "category": "serif", "license": "OFL-1.1", "type": "google", "url": "https://registry.npmjs.org/@fontsource/pt-serif/-/pt-serif-6.0.0.tgz"}

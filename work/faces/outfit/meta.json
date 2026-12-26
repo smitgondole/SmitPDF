@@ -1,0 +1,1 @@
+{"id": "outfit", "family": "Outfit", "subsets": ["extra", "latin", "latin-ext"], "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900], "styles": ["normal"], "defSubset": "latin", "variable": true, "lastModified": "2026-12-02", "category": "sans-serif", "license": "OFL-1.1", "type": "google", "url": "https://registry.npmjs.org/@fontsource-variable/outfit/-/outfit-6.0.0.tgz"}

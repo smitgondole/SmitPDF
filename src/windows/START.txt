@@ -1,0 +1,74 @@
+Smit PDF 1.1 for Windows 10 and 11 (x64)
+
+Getting started
+
+1. Use Extract All on the ZIP. Keep the files in the same folder.
+2. Open SmitPDF.exe. The portable Windows app uses Microsoft Edge WebView2.
+   The Windows launcher is unsigned. If you prefer, open SmitPDF.html
+   directly in a current version of Edge or Chrome. It has the same tools.
+3. Choose Try a sample PDF for a five-page example. You can also drop a PDF
+   onto the opening screen. All processing runs locally.
+
+Correcting orientation
+
+Open a PDF and choose Edit as-is to start editing with no automatic rotation.
+Choose Auto-orient pages to check every page, including scans. It uses reading
+direction so correctly oriented landscape pages can stay wide. Open Pages,
+filter by To check and verify uncertain pages. Use the curved arrows to
+rotate by 90 degrees. Press twice for a half turn.
+Export a Standard PDF for viewing or printing. For rotation-only changes,
+the app updates page rotations without rasterizing the original pages.
+
+Choose Back at the top left to return to the upload screen and open
+another file. Export first to keep your edits.
+
+Editing a scan or photo
+
+For photos, choose the language before Import photos. For a scanned PDF,
+select Read text and choose a language and page range. English, Hindi and
+Marathi are included. Keep the app open while processing. Clear printed
+text works best. Always check recognition, especially names, tables and
+numbers. Check orange outlines first.
+
+Click recognized text or ordinary PDF text to change it. Drag to move a box
+or use the blue corner to change its width. Press Fit text to expand the box.
+Use Region to select part of a page and move or replace it. You can also add
+photos, text, highlights and pen strokes. Ctrl+Z undoes and Ctrl+Y redoes.
+On narrow screens, scroll the tool strip sideways for additional controls.
+
+Matching fonts
+
+Select a line to see its font. When you replace a word, Smit PDF reuses
+the original embedded letters where available. If the new word fits, the
+surrounding words stay in place. Check the note below the font name for
+substitutions. Photos and scanned pages use an estimated visual match.
+
+Click the font name to search 219 offline families and preview 2,909
+styles. Choose the weight and style, then click Use font. For the most
+consistent printed result, export a Standard PDF. Form readers may change
+the appearance of a field when you edit its value.
+
+Exporting
+
+Choose Standard PDF for a print copy. Edited pages use a high-resolution
+image plus a searchable text layer where supported. Use Fillable PDF for
+interactive fields in a compatible PDF form reader. Review the layout before
+printing. Font substitution, line breaks, symbols and scripts may vary by
+viewer. Photos do not contain the original document's font and layer data.
+
+Saved files go to the selected location or Downloads. Keep the source file.
+Edits are held in memory until export. Close and reopen a document to start
+again. Large scans require extra memory. Split a very large scan when working
+on a device with limited memory.
+
+Limits
+
+The rotation tool handles multiples of 90 degrees. It cannot correct a skewed
+camera angle or independently straighten several regions on one page.
+Encrypted PDFs are not supported. Saving may invalidate digital signatures.
+Rebuilding edited pages can flatten links, annotations and form controls.
+Covering or replacing content is visual editing. Earlier PDF data can remain
+in the file. Do not use this tool to redact confidential information.
+
+Open Help, then About and licenses, for component credits.
+

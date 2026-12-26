@@ -1,0 +1,1 @@
+{"id": "caladea", "family": "Caladea", "subsets": ["extra", "latin", "latin-ext"], "weights": [400, 700], "styles": ["italic", "normal"], "defSubset": "latin", "variable": false, "lastModified": "2026-05-27", "category": "serif", "license": "OFL-1.1", "type": "google", "url": "https://registry.npmjs.org/@fontsource/caladea/-/caladea-6.0.0.tgz"}
